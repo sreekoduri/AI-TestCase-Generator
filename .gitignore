@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+
+# Environment variables
+.env
+
+# Generated files
+output/
+test_cases.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
